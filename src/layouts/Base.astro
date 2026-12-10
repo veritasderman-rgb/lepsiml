@@ -34,8 +34,8 @@ const {
 const pageTitle =
   fullTitle ?? (title ? `${title} — ${site.name}` : `${site.name} — ${site.election}`);
 
-const canonical = new URL(pathname, Astro.site ?? "https://lepsiml.cz");
-const ogImageUrl = new URL(ogImage, Astro.site ?? "https://lepsiml.cz");
+const canonical = new URL(pathname, Astro.site ?? "https://www.lepsiml.cz");
+const ogImageUrl = new URL(ogImage, Astro.site ?? "https://www.lepsiml.cz");
 ---
 
 <!doctype html>
