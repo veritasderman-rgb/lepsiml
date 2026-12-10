@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
-Disallow: /vysledky
+# Neveřejné vyhodnocení dotazníku. Pravidlo je ukotvené na konec cesty,
+# aby neblokovalo veřejnou stránku /vysledky-voleb.
+Disallow: /vysledky$
+Disallow: /vysledky?
 
-Sitemap: https://lepsiml.cz/sitemap.xml
+Sitemap: https://www.lepsiml.cz/sitemap-index.xml

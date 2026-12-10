@@ -2,7 +2,7 @@
 // (ZLM-dotaznik-A4-oboustranne.pdf). Když se mění tisk, mění se i tohle.
 
 /** Cílová adresa pro QR kód na tištěném dotazníku. Krátká schválně. */
-export const surveyUrl = "https://lepsiml.cz/dotaznik";
+export const surveyUrl = "https://www.lepsiml.cz/dotaznik";
 
 /**
  * Endpoint, kam formulář posílá odpovědi. Serverless funkce na Vercelu
